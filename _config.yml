@@ -23,6 +23,10 @@ publication_category:
   conferences:
     title: "Conference Papers"
 
+include:
+  - _pages
+  - files
+
 collections:
   publications:
     output: true
